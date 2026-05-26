@@ -1,0 +1,29 @@
+env
+venv/
+*.egg-info/
+dist/
+build/
+
+# Excel temp and lock files
+~$*.xlsm
+~$*.xlsx
+~$*.xls
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore staging and output
+data/staged/*
+data/output/*
+
+# Ignore parquet files
+*.parquet
+
+# Ignore log files
+*.log
+
+# Ignore notebook checkpoints
+*.ipynb_checkpoints
+
+!*.gitkeep
